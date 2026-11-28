@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/dafa929/iautofish-android"
-version = "1.0.0"
+version = "1.0.1"
 
 [info]
 name = "iAutoFish Android"
@@ -14,8 +14,8 @@ platform = "android-arm64"
 [[variants.client.assets]]
 type = "zip"
 urls = [
-  "https://github.com/dafa929/iautofish-android/releases/download/v1.0.0/iautofish-android-arm64.zip"
+  "https://github.com/dafa929/iautofish-android/releases/download/v1.0.1/iautofish-android-arm64.zip"
 ]
 placements = [
-  { src = "iautofish/*", dest = "mods/iautofish/" }
+  { src = "iautofish/*", dest = "mods/" }
 ]
