@@ -7,7 +7,7 @@ name = "iAutoFish Android"
 description = "Android native mod for LeviLauncher"
 tags = ["mod", "client", "android"]
 
-[variants.client]
+[[variants.client]]
 platform = "android-arm64"
 
 [variants.client.dependencies]
