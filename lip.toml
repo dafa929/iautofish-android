@@ -7,14 +7,13 @@ name = "iAutoFish Android"
 description = "Android native mod for LeviLauncher"
 tags = ["mod", "client", "android"]
 
-[[variants]]
-label = "client"
+[variants.client]
 platform = "android-arm64"
 
-[variants.dependencies]
+[variants.client.dependencies]
 "github.com/LiteLDev/LeviLamina" = "*"
 
-[[variants.assets]]
+[[variants.client.assets]]
 type = "zip"
 urls = [
   "https://github.com/dafa929/iautofish-android/releases/download/v1.0.0/iautofish-android-arm64.zip"
