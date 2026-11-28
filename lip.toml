@@ -8,6 +8,7 @@ description = "Android native mod for LeviLauncher"
 tags = ["mod", "client", "android"]
 
 [[variants.client]]
+side = "client"
 platform = "android-arm64"
 
 [variants.client.dependencies]
