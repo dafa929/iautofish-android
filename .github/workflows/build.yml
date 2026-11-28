@@ -23,7 +23,8 @@ jobs:
           mkdir -p dist/${{ env.MOD_NAME }}
           cp build/lib${{ env.MOD_NAME }}.so dist/${{ env.MOD_NAME }}/
           cp manifest.json dist/${{ env.MOD_NAME }}/
-          cd dist && zip -r ../${{ env.MOD_NAME }}-android-arm64.zip ${{ env.MOD_NAME }}
+          cp lip.toml dist/
+          cd dist && zip -r ../${{ env.MOD_NAME }}-android-arm64.zip .
       - name: Create Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
