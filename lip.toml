@@ -11,14 +11,11 @@ tags = ["mod", "client", "android"]
 side = "client"
 platform = "android-arm64"
 
-[variants.client.dependencies]
-"github.com/LiteLDev/LeviLamina" = "*"
-
 [[variants.client.assets]]
 type = "zip"
 urls = [
   "https://github.com/dafa929/iautofish-android/releases/download/v1.0.0/iautofish-android-arm64.zip"
 ]
 placements = [
-  { src = "iautofish/*", dest = "plugins/iautofish/" }
+  { src = "iautofish/*", dest = "mods/iautofish/" }
 ]

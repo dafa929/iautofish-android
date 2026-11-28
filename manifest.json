@@ -2,7 +2,7 @@
   "name": "iautofish",
   "entry": "libiautofish.so",
   "version": "1.0.0",
-  "type": "native",
+  "type": "preload-native",
   "author": "dafa929",
-  "description": "Android native mod"
+  "description": "Android native auto-fishing mod"
 }
