@@ -1,5 +1,5 @@
 format = 4
-tooth = "github.com/dafa929/iautofish-android"
+id = "github.com/dafa929/iautofish-android"
 version = "1.0.0"
 
 [info]
