@@ -12,6 +12,13 @@ jobs:
       contents: write
     steps:
       - uses: actions/checkout@v4
+
+      - name: Download GlossHook SDK (arm64-v8a)
+        run: |
+          mkdir -p include libs/arm64-v8a
+          curl -L -o include/Gloss.h https://raw.githubusercontent.com/XMDS/GlossHook/main/Gloss.h
+          curl -L -o libs/arm64-v8a/libGlossHook.so https://github.com/XMDS/GlossHook/raw/main/libs/arm64-v8a/libGlossHook.so
+
       - name: Build Native Library (.so)
         run: |
           cmake -B build \
@@ -25,6 +32,7 @@ jobs:
           cp manifest.json dist/${{ env.MOD_NAME }}/
           cp lip.toml dist/
           cd dist && zip -r ../${{ env.MOD_NAME }}-android-arm64.zip .
+
       - name: Create Release
         if: startsWith(github.ref, 'refs/tags/v')
         uses: softprops/action-gh-release@v2
